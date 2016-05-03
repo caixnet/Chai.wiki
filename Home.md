@@ -6,7 +6,7 @@
 * Jpanese and Chia document of [Japanese](https://github.com/caixnet/Chia/blob/JPN/Chia%20and%20Hiragana.pdf)
 * Korean and Chia document of [Korean](https://github.com/caixnet/Chia/blob/KOR/Chia%20and%20Korean.pdf)
 
-![triacode keyboard](https://github.com/caixnet/Chia/blob/IMG/triacodeKeyboard.png)
+
 
 Chia gesture input keyboard demo of [triacode keyboard introduce](https://github.com/triacode/gesture/blob/keyboard/TRIA2013demo.mp4)
 
