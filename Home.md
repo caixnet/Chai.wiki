@@ -9,6 +9,6 @@
 
 ![triacode keyboard](https://github.com/caixnet/Chia/blob/IMG/triacodeKeyboard.png)
 
-Chia gesture input keyboard demo of [triacode keyboard introduce](https://github.com/triacode/gesture/blob/keyboard/TRIA2013demo.mp4)
+Chia gesture input keyboard demo of [triacode keyboard introduce](https://www.youtube.com/watch?v=h2YsgOuO2fU)
 
 Chia is colang that base from [triacode](https://github.com/triacode/colang/blob/characters/TRIA_Disclosure20130819-fin.pdf).
