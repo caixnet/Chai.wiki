@@ -1,4 +1,4 @@
-# Welcome to the Chia wiki!
+# Welcome to the Chia language wiki!
 ![Chia](https://github.com/caixnet/Chia/blob/IMG/chia.png)
 * Chia colang document of [Chia language introduce](https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf)
 * English and Chia document of [English](https://github.com/caixnet/Chia/blob/ENU/english%20and%20chia.pdf)
