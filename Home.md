@@ -1,5 +1,5 @@
 # Welcome to the Chia language wiki!
-![Chia](https://github.com/caixnet/Chia/blob/IMG/chia.png)
+![Chia](https://github.com/caixnet/Chia/blob/IMG/chia.png)    Download [Chia font](https://github.com/caixnet/Chia/blob/CYA/Chia.ttf)
 * Chia colang document of [Chia language introduce](https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf)
 * English and Chia document of [English](https://github.com/caixnet/Chia/blob/ENU/english%20and%20chia.pdf)
 * Chinese and Chia document of [Chinese](https://github.com/caixnet/Chia/blob/CHN/chia%20and%20chinese.pdf)
