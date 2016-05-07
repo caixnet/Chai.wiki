@@ -1,13 +1,14 @@
 [[ https://github.com/caixnet/Chia/blob/IMG/ChiaLogo.png ]]
-Welcome to the Chia language wiki! <br/>
+'''Welcome to the Chia language wiki!'''  <br/>
 Chia is a constructed language invented by Daway in 2013, that designed for use on electronic devices for English, Chinese, Japanese, Korean and other languages.<br/>
-It is designed to make an interactive language to use on wearable devices, touch screen, virtual reality and used input method for other languages.
+It is designed to make an interactive language to use on wearable devices, touch screen, virtual reality and used input method for other languages.<br/>
+It have independent pronouns, vocabulary and grammar.<br/>
 
 = Alphabet =
 == Chia alphabet  ==
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20alphabet.png | height = 100px ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20alphabet.png | height = 80px ]]
 |-
 |}
 
@@ -65,11 +66,11 @@ It is designed to make an interactive language to use on wearable devices, touch
 * Distinction two vowels combine to use 'L' on before a vowels (e.g haru != harLu)
 
 = Vocabulary =
-TBD
+[https://https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
 = Grammar =
-TBD
+[https://https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
 == Syntax ==
-TBD
+[https://https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
 == Chia numbers ==
 {|border="0"
 |-
@@ -102,4 +103,5 @@ TBD
 *[https://github.com/triacode/colang/blob/characters/TRIA_Disclosure20130819-fin.pdf Chia electronic devices introduce]
 *[https://github.com/caixnet/Chia/blob/CYA/Chia.ttf Download demo Chia Font ]
 = External links =
-[http://www.omniglot.com/links/conlangs.htm omniglot colang]
+*[http://www.omniglot.com/links/conlangs.htm Omniglot Constructed languages]
+*[http://www.nltk.org Natural Language Toolkit]
