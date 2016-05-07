@@ -18,8 +18,8 @@ It have independent pronouns, vocabulary and grammar.<br/>
 == Chia character code  ==
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20character.png | height = 400px ]]
-|| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20magicCube.png | height = 300px ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20character.png | height = 430px ]]
+|| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20magicCube.png | height = 250px ]]
 |-
 |}
 == Chia code notable features ==
@@ -52,7 +52,7 @@ It have independent pronouns, vocabulary and grammar.<br/>
 == Chia consonants ==
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20consonat.png | height = 120px ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20consonat.png | height = 110px ]]
 |-
 |}
 
@@ -94,9 +94,9 @@ It have independent pronouns, vocabulary and grammar.<br/>
 = Chia language used for electronic devices =
 {|
 |-
-| [[https://github.com/caixnet/Chia/blob/IMG/Chia%20phone%20IME.png|height = 300px | Chia phone IME]]
-|| [[https://github.com/caixnet/Chia/blob/IMG/Chia%20watch%20IME.png|height = 200px | Chia watch IME]]
-|| [[https://github.com/caixnet/Chia/blob/IMG/Chia%20VR%20IME.png|height = 80px | Chia VR IME ]]
+| [[https://github.com/caixnet/Chia/blob/IMG/Chia%20phone%20IME.png|height = 350px | Chia phone IME]]
+|| [[https://github.com/caixnet/Chia/blob/IMG/Chia%20watch%20IME.png|height = 150px | Chia watch IME]]
+|| [[https://github.com/caixnet/Chia/blob/IMG/Chia%20VR%20IME.png|height = 40px | Chia VR IME ]]
 |}
 
 *[https://www.youtube.com/watch?v=h2YsgOuO2fU Chia IME demo]
