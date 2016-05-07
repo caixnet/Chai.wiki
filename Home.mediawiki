@@ -77,6 +77,11 @@ It have independent pronouns, vocabulary and grammar.<br/>
 = Grammar =
 [https://https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
 == Syntax ==
+{|border="0"
+|-
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20Time.png |height = 150px  ]]
+|-
+|}
 [https://https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
 == Chia numbers ==
 {|border="0"
