@@ -1,0 +1,105 @@
+[[ https://github.com/caixnet/Chia/blob/IMG/ChiaLogo.png ]]
+Welcome to the Chia language wiki! <br/>
+Chia is a constructed language invented by Daway in 2013, that designed for use on electronic devices for English, Chinese, Japanese, Korean and other languages.<br/>
+It is designed to make an interactive language to use on wearable devices, touch screen, virtual reality and used input method for other languages.
+
+= Alphabet =
+== Chia alphabet  ==
+{|border="0"
+|-
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20alphabet.png | height = 100px ]]
+|-
+|}
+
+* The spreadsheet are include to compare Chia alphabet and English alphabet.
+* Chia alphabet have 28 symbols(2 symbols are reserved).
+* It's normal used 26 symbols: 6 vowels, 20 consonants.
+== Chia character code  ==
+{|border="0"
+|-
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20character.png | height = 400px ]]
+|| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20magicCube.png | height = 300px ]]
+|-
+|}
+== Chia code notable features ==
+* All Chia characters are from one structure.
+* Chia alphabet is subset of triacode. 
+* Chia alphabet are designed base from triacode set. 
+* TriaCode have 54 symbols that included 26 Chia alphabet,10 numbers and 18 control and punctuation symbols.
+* Triacode Symbols starting from upper left corner are designed for the 26 Chia alphabets.
+* Triacode Symbols starting from upper right corner are designed for the 10 Chia numbers.
+* One Chia alphabet in Chia maps to one phonetic alphabet.
+* Chia alphabets can be write for languages pronunciation like an International Auxiliary Language..
+* Chia is a constructed language that create words which are formed by combining two or more elements over from 10,500 Chia elements.
+* Just only four endpoints sensor can be discriminated Chia characters in UI devices.
+* With the 4 endpoints routes and unified encoding rules, it is easy to learn and understanding.
+* TriaCode is a input system that designed to use for electronic devices, like touch screen, virtual reality and wearable devices.
+* All triacode symboles can be included on a magic cube (6x9=54symboles).
+
+= Pronouns =
+== Chia vowels ==
+{|border="0"
+|-
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20%20vowel.png  ]]
+|-
+|}
+
+* Chia vowels basic 6 vowels "a i u e o y" to combine over 30 vowels.
+* The spreadsheet include Chia compare with Hangul, Hiragana.
+* Chia vowels pronunciation are same Hangul and Hiragana on map.
+
+== Chia consonants ==
+{|border="0"
+|-
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20consonat.png | height = 120px ]]
+|-
+|}
+
+* Chia consonants 20 consonants.
+* Chia consonants are as same as Hangul and Hiragana.
+* Chia vowels pronunciation are same Hangul and Hiragana on map. pronunciation of Japanese and Korean can be write by Chia.
+* basic a consonants combine with a vowels to make a Chia element (e.g. ga).
+* Chia elements combine rules is consonants + vowels + consonants, vowels + consonants (e.g gan, ya, an).
+* the Chia elements have over 10,500 Chia elements.
+* A word which are formed by combining two or more Chia elements.
+* Distinction two vowels combine to use 'L' on before a vowels (e.g haru != harLu)
+
+= Vocabulary =
+TBD
+= Grammar =
+TBD
+== Syntax ==
+TBD
+== Chia numbers ==
+{|border="0"
+|-
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20number.png  ]]
+|-
+|}
+= Documents =
+* Chia colang document of [ https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
+* English and Chia document of  [ https://github.com/caixnet/Chia/blob/ENU/english%20and%20chia.pdf English ] 
+* Chinese and Chia document of  [ https://github.com/caixnet/Chia/blob/CHN/chia%20and%20chinese.pdf Chinese]
+* Jpanese and Chia document of  [ https://github.com/caixnet/Chia/blob/JPN/Chia%20and%20Hiragana.pdf Japanese]
+* Korean and Chia document of  [ https://github.com/caixnet/Chia/blob/KOR/Chia%20and%20Korean.pdf Korean ] 
+
+= Chia language keyboard =
+{|border="0"
+|-
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20keyboard.png | height = 220px  ]]
+|-
+|}
+
+= Chia language used for electronic devices =
+{|
+|-
+| [[https://github.com/caixnet/Chia/blob/IMG/Chia%20phone%20IME.png|height = 300px | Chia phone IME]]
+|| [[https://github.com/caixnet/Chia/blob/IMG/Chia%20watch%20IME.png|height = 200px | Chia watch IME]]
+|| [[https://github.com/caixnet/Chia/blob/IMG/Chia%20VR%20IME.png|height = 80px | Chia VR IME ]]
+|}
+
+*[https://www.youtube.com/watch?v=h2YsgOuO2fU Chia IME demo]
+*[https://github.com/triacode/colang/blob/characters/TRIA_Disclosure20130819-fin.pdf Chia electronic devices introduce]
+*[https://github.com/caixnet/Chia/blob/CYA/Chia.ttf Download demo Chia Font ]
+= External links =
+[http://www.omniglot.com/links/conlangs.htm omniglot colang]
