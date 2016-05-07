@@ -41,7 +41,7 @@ It have independent pronouns, vocabulary and grammar.<br/>
 == Chia vowels ==
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20%20vowel.png |height = 100px  ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20%20vowel.png |height = 80px  ]]
 |-
 |}
 
@@ -52,7 +52,7 @@ It have independent pronouns, vocabulary and grammar.<br/>
 == Chia consonants ==
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20consonat.png | height = 100px ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20consonat.png | height = 80px ]]
 |-
 |}
 
