@@ -3,6 +3,7 @@
 Chia is a constructed language invented by Daway in 2013, that designed for use on electronic devices for English, Chinese, Japanese, Korean and other languages.<br/>
 It is designed to make an interactive language to use on wearable devices, touch screen, virtual reality and used input method for other languages.<br/>
 It have independent pronouns, vocabulary and grammar.<br/>
+Language is a tool for thinking, via new vision to think about the world.
 
 = Alphabet =
 == Chia alphabet  ==
@@ -75,7 +76,6 @@ It have independent pronouns, vocabulary and grammar.<br/>
 
 [https://https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
 = Grammar =
-[https://https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
 == Syntax ==
 {|border="0"
 |-
