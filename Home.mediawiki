@@ -66,6 +66,13 @@ It have independent pronouns, vocabulary and grammar.<br/>
 * Distinction two vowels combine to use 'L' on before a vowels (e.g haru != harLu)
 
 = Vocabulary =
+{|border="0"
+|-
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20word.png |height = 250px  ]]
+|-
+|}
+
+
 [https://https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
 = Grammar =
 [https://https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
