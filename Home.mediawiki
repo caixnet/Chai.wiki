@@ -18,7 +18,7 @@ It have independent pronouns, vocabulary and grammar.<br/>
 == Chia character code  ==
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20character.png |height = 300px ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20character.png |height = 250px ]]
 || [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20magicCube.png |height = 150px ]]
 |-
 |}
@@ -41,7 +41,7 @@ It have independent pronouns, vocabulary and grammar.<br/>
 == Chia vowels ==
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20%20vowel.png |height = 80px  ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20%20vowel.png |height = 50px  ]]
 |-
 |}
 
@@ -52,7 +52,7 @@ It have independent pronouns, vocabulary and grammar.<br/>
 == Chia consonants ==
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20consonat.png | height = 80px ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20consonat.png | height = 50px ]]
 |-
 |}
 
@@ -74,7 +74,7 @@ It have independent pronouns, vocabulary and grammar.<br/>
 == Chia numbers ==
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20number.png |height = 120px  ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20number.png |height = 100px  ]]
 |-
 |}
 = Documents =
@@ -87,7 +87,7 @@ It have independent pronouns, vocabulary and grammar.<br/>
 = Chia language keyboard =
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20keyboard.png | height = 220px  ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20keyboard.png | height = 200px  ]]
 |-
 |}
 
