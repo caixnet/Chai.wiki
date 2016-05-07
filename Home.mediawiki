@@ -74,7 +74,7 @@ Language is a tool for thinking, via new vision to think about the world.
 |}
 
 
-[https://https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
+[https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
 = Grammar =
 == Syntax ==
 {|border="0"
@@ -82,7 +82,7 @@ Language is a tool for thinking, via new vision to think about the world.
 | [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20Time.png |height = 150px  ]]
 |-
 |}
-[https://https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
+[https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
 == Chia numbers ==
 {|border="0"
 |-
