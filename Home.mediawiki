@@ -103,7 +103,7 @@ Language is a tool for thinking, via new vision to think about the world.
 |-
 |}
 
-= Chia character used for electronic devices =
+= Chia character used on electronic devices =
 (c)TriaCode is designed to make an interactive language to use on wearable devices, touch screen, virtual reality and used input method for other languages.<br/>
 Chia character is (c)triacode subset.<br/>
 (c)triacode have been application for a patent.
