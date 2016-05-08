@@ -105,6 +105,7 @@ Language is a tool for thinking, via new vision to think about the world.
 
 = Chia language used for electronic devices =
 (c)TriaCode is designed to make an interactive language to use on wearable devices, touch screen, virtual reality and used input method for other languages.<br/>
+(c)triacode have been application for a patent.
 {|
 |-
 | [[https://github.com/caixnet/Chia/blob/IMG/Chia%20phone%20IME.png|height = 250px | Chia phone IME]]
