@@ -1,7 +1,7 @@
 [[ https://github.com/caixnet/Chia/blob/IMG/ChiaLogo.png ]]
 '''Welcome to the Chia language wiki!'''  <br/>
 Chia is a constructed language invented by Daway in 2013, that designed for use on electronic devices for English, Chinese, Japanese, Korean and other languages.<br/>
-It is designed to make an interactive language to use on wearable devices, touch screen, virtual reality and used input method for other languages.<br/>
+Chia like a international auxiliary language can be write for other languages pronunciation.<br/> 
 It have independent pronouns, vocabulary and grammar.<br/>
 Language is a tool for thinking, via new vision to think about the world.
 
@@ -31,7 +31,7 @@ Language is a tool for thinking, via new vision to think about the world.
 * Triacode Symbols starting from upper left corner are designed for the 26 Chia alphabets.
 * Triacode Symbols starting from upper right corner are designed for the 10 Chia numbers.
 * One Chia alphabet in Chia maps to one phonetic alphabet.
-* Chia alphabets can be write for languages pronunciation like an International Auxiliary Language..
+* Chia alphabets can be write for languages pronunciation like an International Auxiliary Language.
 * Chia is a constructed language that create words which are formed by combining two or more elements over from 10,500 Chia elements.
 * Just only four endpoints sensor can be discriminated Chia characters in UI devices.
 * With the 4 endpoints routes and unified encoding rules, it is easy to learn and understanding.
@@ -104,6 +104,7 @@ Language is a tool for thinking, via new vision to think about the world.
 |}
 
 = Chia language used for electronic devices =
+(c)TriaCode is designed to make an interactive language to use on wearable devices, touch screen, virtual reality and used input method for other languages.<br/>
 {|
 |-
 | [[https://github.com/caixnet/Chia/blob/IMG/Chia%20phone%20IME.png|height = 250px | Chia phone IME]]
