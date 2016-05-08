@@ -27,9 +27,9 @@ Language is a tool for thinking, via new vision to think about the world.
 * All Chia characters are from one structure.
 * Chia alphabet is subset of triacode. 
 * Chia alphabet are designed base from triacode set. 
-* TriaCode have 54 symbols that included 26 Chia alphabet,10 numbers and 18 control and punctuation symbols.
-* Triacode Symbols starting from upper left corner are designed for the 26 Chia alphabets.
-* Triacode Symbols starting from upper right corner are designed for the 10 Chia numbers.
+* (c)TriaCode have 54 symbols that included 26 Chia alphabet,10 numbers and 18 control and punctuation symbols.
+* (c)Triacode Symbols starting from upper left corner are designed for the 26 Chia alphabets.
+* (c)Triacode Symbols starting from upper right corner are designed for the 10 Chia numbers.
 * One Chia alphabet in Chia maps to one phonetic alphabet.
 * Chia alphabets can be write for languages pronunciation like an International Auxiliary Language.
 * Chia is a constructed language that create words which are formed by combining two or more elements over from 10,500 Chia elements.
