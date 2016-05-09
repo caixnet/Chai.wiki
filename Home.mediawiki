@@ -95,7 +95,7 @@ Language is a tool for thinking, via new vision to think about the world.
 * Chinese and Chia document of  [ https://github.com/caixnet/Chia/blob/CHN/chia%20and%20chinese.pdf Chinese]
 * Jpanese and Chia document of  [ https://github.com/caixnet/Chia/blob/JPN/Chia%20and%20Hiragana.pdf Japanese]
 * Korean and Chia document of  [ https://github.com/caixnet/Chia/blob/KOR/Chia%20and%20Korean.pdf Korean ] 
-
+* Sample: a Chinese, English, Korean with Chia pronouns version of [https://github.com/caixnet/Chia/blob/CYA/Chia-woudejil.pdf Tao Te Cing (beta)]
 = Chia character keyboard =
 {|border="0"
 |-
