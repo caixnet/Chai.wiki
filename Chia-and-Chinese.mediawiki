@@ -2,8 +2,8 @@
 '''欢迎来到洽语(Chia)维基!'''  <br/>
 Chia语是一种人工语言在2013年，设计目的是应用于电子设备上的交互，如英语，汉语，日语，韩语等其他语言的输入上。<br/>
 Chia作为一种国际辅助语，帮助不同语言之间的中介语言，一种统一的发音标记录其他语言。<br/> 
-Chia是一种道家的阴阳五行为出发点语言有自己的独立的发音、词汇和语法。<br/>
-Chia做为一种计算机编程语言。<br/>
+Chia是一种道家的阴阳五行为出发点，语言有自己的独立的发音、词汇和语法，易学、易用、方便记忆为设计目的。<br/>
+Chia做为一种计算机编程语言，在设计当中。<br/>
 语言是思维的工具，通过新视角读世界。
 
 = 字母 =
@@ -24,7 +24,7 @@ Chia做为一种计算机编程语言。<br/>
 || [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20magicCube.png |height = 150px ]]
 |-
 |}
-五行学说演化的文字符号字符树
+五行学说演化的Chia文字符号字符树
 == Chia语言特征 ==
 * 四点一画是Chia语言的基本特征，有规律、简单、易行.
 * 所有的Chia字符是都是统一的结构上衍生的。
@@ -76,9 +76,8 @@ Chia做为一种计算机编程语言。<br/>
 | [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20word.png |height = 250px  ]]
 |-
 |}
-五行学说演化的色的不同命名。
-
-[https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
+五行学说演化的不同色彩的命名的词组生成的例子。<br/>
+光（日）为出发点，自然界的木（绿色）、火（红色）、水（蓝色）为三基色金和金（亮）与土（暗），以及近(N)为组合产生不同色彩的命名。 [https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
 = 语法 =
 == 时态 ==
 {|border="0"
