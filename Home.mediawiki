@@ -3,6 +3,7 @@
 Chia is a constructed language invented by Daway in 2013, that designed for use on electronic devices for English, Chinese, Japanese, Korean and other languages.<br/>
 Chia like a international auxiliary language can be write for other languages pronunciation.<br/> 
 It have independent pronouns, vocabulary and grammar.<br/>
+It's desinged a program language.<br/>
 Language is a tool for thinking, via new vision to think about the world.
 
 = Alphabet =
