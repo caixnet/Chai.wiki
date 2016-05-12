@@ -119,7 +119,8 @@ Chia字母是(c)triacode的子集<br/>
 || [[https://github.com/caixnet/Chia/blob/IMG/Chia%20VR%20IME.png|height = 30px | Chia VR IME ]]
 |}
 
-*[https://www.youtube.com/watch?v=h2YsgOuO2fU Chia输入的演示视频]
+*[https://www.youtube.com/watch?v=h2YsgOuO2fU Chia输入的演示视频youtube] <br/>
+[https://github.com/triacode/gesture/blob/keyboard/TRIA2013demo.mp4 输入的演示视频仅供大陆使用]
 *[https://github.com/triacode/colang/blob/characters/TRIA_Disclosure20130819-fin.pdf triaCode的介绍资料]
 *[https://github.com/caixnet/Chia/blob/CYA/Chia.ttf 下载Chia演示字体 ]
 = 其他相关连接 =
