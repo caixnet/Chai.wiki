@@ -10,7 +10,7 @@ Chia做为一种计算机编程语言（实际上计算机语言也是一种人�
 == Chia 字母表  ==
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20alphabet.png | height = 50px ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20alphabet.png | height = 60px ]]
 |-
 |}
 
@@ -46,7 +46,7 @@ Chia做为一种计算机编程语言（实际上计算机语言也是一种人�
 == Chia 元音 ==
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20%20vowel.png |height = 50px  ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20%20vowel.png |height = 70px  ]]
 |-
 |}
 
@@ -57,7 +57,7 @@ Chia做为一种计算机编程语言（实际上计算机语言也是一种人�
 == Chia 辅音 ==
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20consonat.png | height = 50px ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20consonat.png | height = 70px ]]
 |-
 |}
 
