@@ -43,7 +43,7 @@ Language is a tool for thinking, via new vision to think about the world.
 == Chia vowels ==
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20%20vowel.png |height = 50px  ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20%20vowel.png |height = 70px  ]]
 |-
 |}
 
@@ -54,7 +54,7 @@ Language is a tool for thinking, via new vision to think about the world.
 == Chia consonants ==
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20consonat.png | height = 50px ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20consonat.png | height = 70px ]]
 |-
 |}
 
