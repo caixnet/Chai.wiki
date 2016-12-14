@@ -105,7 +105,10 @@ Chia做为一种计算机编程语言（实际上计算机语言也是一种人�
 
 {|border="0"
 |-
-| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20keyboard.png | height = 200px  ]]
+| [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20keyboard.png | height = 150px  ]]
+| [[https://github.com/caixnet/Chia/blob/IMG/cya9key.png|height = 140px ]]
+| [[https://github.com/caixnet/Chia/blob/IMG/kor9key.png|height = 140px ]]
+| [[https://github.com/caixnet/Chia/blob/IMG/enu9key.png|height = 140px ]]
 |-
 |}
 
