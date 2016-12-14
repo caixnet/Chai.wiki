@@ -103,6 +103,7 @@ Language is a tool for thinking, via new vision to think about the world.
 | [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20keyboard.png | height = 150px  ]]
 | [[https://github.com/caixnet/Chia/blob/IMG/cya9key.png|height = 140px ]]
 | [[https://github.com/caixnet/Chia/blob/IMG/enu9key.png|height = 140px ]]
+| [[https://github.com/caixnet/Chia/blob/IMG/kor9key.png|height = 140px ]]
 |-
 |}
 
