@@ -1,6 +1,5 @@
-[[ https://github.com/caixnet/Chia/blob/IMG/ChiaLogo.png ]] 
-[[ https://github.com/caixnet/caixnet.github.io/blob/master/chia2ko1demo.svg ]]
-'''Welcome to the Chia language wiki!'''  <br/>
+[[ https://github.com/caixnet/Chia/blob/IMG/ChiaLogo.png ]]  [[ https://github.com/caixnet/caixnet.github.io/blob/master/chia2ko1demo.svg ]] [https://caixnet.github.io '''Welcome to the Chia language wiki!''']
+
 Chia is a constructed language invented by Daway in 2013, that designed for use on electronic devices for English, Chinese, Japanese, Korean and other languages.<br/>
 Chia like a international auxiliary language can be write for other languages pronunciation.<br/> 
 It have independent pronouns, vocabulary and grammar.<br/>
@@ -91,6 +90,7 @@ Language is a tool for thinking, via new vision to think about the world.
 | [[ https://github.com/caixnet/Chia/blob/IMG/Chia%20number.png |height = 100px  ]]
 |-
 |}
+[https://github.com/caixnet/Chia Chia number]
 = Documents =
 * Chia colang document of [ https://github.com/caixnet/Chia/blob/CYA/chia%20lang.pdf Chia Language]
 * English and Chia document of  [ https://github.com/caixnet/Chia/blob/ENU/english%20and%20chia.pdf English ] 
@@ -125,4 +125,4 @@ Chia character is (c)triacode subset.<br/>
 = External links =
 *[http://www.omniglot.com/links/conlangs.htm Omniglot Constructed languages]
 *[http://www.nltk.org Natural Language Toolkit]
-**[http://https://caixnet.github.io Chia & Korean site]
+*[http://https://caixnet.github.io Chia & Korean site]
