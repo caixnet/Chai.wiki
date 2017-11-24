@@ -6,7 +6,7 @@ Chia like a international auxiliary language can be write for other languages pr
 It have independent pronouns, vocabulary and grammar.<br/>
 It's desinged a program language.<br/>
 Language is a tool for thinking, via new vision to think about the world.
-
+*[http://https://caixnet.github.io Chia & Korean Demo site (used chrome)]
 = Alphabet =
 == Chia alphabet  ==
 {|border="0"
