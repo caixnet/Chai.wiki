@@ -1,5 +1,5 @@
 [[ https://github.com/caixnet/Chia/blob/IMG/ChiaLogo.png ]]  
-[https://caixnet.github.io '''Welcome to the Chia language wiki!''' <br/>]
+[https://caixnet.github.io '''Welcome to the Chai language wiki!''' <br/>]
 Chai is a constructed language invented by Daway in 2013, that designed for use on electronic devices for English, Chinese, Japanese, Korean and other languages.<br/>
 Chai like a international auxiliary language can be write for other languages pronunciation.<br/> 
 It have independent pronouns, vocabulary and grammar.<br/>
